@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ระบบขออนุมัติและบริหารจัดการการใช้รถส่วนกลาง</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #f8fafc;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://script.google.com/a/macros/kmitl.ac.th/s/AKfycbyiEONjyFQGRpvxVaWlz2VoMvASwOZwfJa7fvqjfV3yqNefdcuCmLjz0LN-Ht33hIVg/exec"
+    allow="fullscreen"
+  ></iframe>
+</body>
+</html>
